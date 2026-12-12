@@ -10,7 +10,7 @@
   - https://pixerhp.itch.io/hatchetflair
 - Community Discord Server
   - https://discord.gg/4Y3xs8SVqf
-- Associated YouTube Channel
+- Fleradove Games YouTube Channel
   - https://www.youtube.com/@hatchetflair
 
 ## What is Hatchetflair?
